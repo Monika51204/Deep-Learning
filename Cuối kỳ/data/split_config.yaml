@@ -1,0 +1,45 @@
+{
+  "manifest_version": "manifest_v1",
+  "seed": 42,
+  "n_folds": 3,
+  "n_trials": 5000,
+  "test_ratio_target": 0.15,
+  "test_ratio_actual": 0.1503,
+  "n_images_used": 1351,
+  "n_unresolved_excluded": 0,
+  "group_key": "video_id (verified only)",
+  "fold_semantics": "fold = validation fold of a development video; train = other development videos",
+  "test_locked": true,
+  "test_policy": "Test chỉ dùng cho đánh giá cuối; không tuning/chọn mô hình/chọn threshold trên Test.",
+  "inputs": {
+    "mapping": "DEEP LEARNING-BASED DROWNING DETECTION\\data\\metadata\\video_mapping.csv",
+    "coco": "DEEP LEARNING-BASED DROWNING DETECTION\\data\\processed\\annotations_coco.json"
+  },
+  "manifest_sha256": "4b45290c87bcb21086df8ce979f8ceb55694bf474ce04f2deffcaac406907189",
+  "stats": {
+    "fold_1_valid": {
+      "videos": 19,
+      "images": 385,
+      "drowning_boxes": 196,
+      "swimming_boxes": 205
+    },
+    "fold_2_valid": {
+      "videos": 25,
+      "images": 381,
+      "drowning_boxes": 199,
+      "swimming_boxes": 212
+    },
+    "fold_3_valid": {
+      "videos": 22,
+      "images": 382,
+      "drowning_boxes": 197,
+      "swimming_boxes": 204
+    },
+    "test": {
+      "videos": 24,
+      "images": 203,
+      "drowning_boxes": 119,
+      "swimming_boxes": 125
+    }
+  }
+}
