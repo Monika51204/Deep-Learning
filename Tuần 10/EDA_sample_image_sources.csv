@@ -1,0 +1,8 @@
+﻿emotion_id,emotion_name,source_row,Usage
+0,Angry,2327,Training
+1,Disgust,20763,Training
+2,Fear,18301,Training
+3,Happy,12723,Training
+4,Sad,12429,Training
+5,Surprise,25028,Training
+6,Neutral,2491,Training

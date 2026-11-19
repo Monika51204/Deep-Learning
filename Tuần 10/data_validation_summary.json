@@ -1,0 +1,163 @@
+{
+  "validation": {
+    "total_rows": 35887,
+    "valid_rows": 35887,
+    "invalid_rows": 0,
+    "required_columns_present": true,
+    "missing_values": {
+      "emotion": 0,
+      "pixels": 0,
+      "Usage": 0
+    },
+    "unexpected_split_values": [],
+    "pixel_count_distribution": {
+      "2304": 35887
+    },
+    "invalid_error_counts": {}
+  },
+  "eda": {
+    "valid_images_analyzed": 35887,
+    "split_totals": {
+      "Training": 28709,
+      "PublicTest": 3589,
+      "PrivateTest": 3589
+    },
+    "class_distribution": {
+      "overall": {
+        "counts": {
+          "0": 4953,
+          "1": 547,
+          "2": 5121,
+          "3": 8989,
+          "4": 6077,
+          "5": 4002,
+          "6": 6198
+        },
+        "percentages": {
+          "0": 13.8017,
+          "1": 1.5242,
+          "2": 14.2698,
+          "3": 25.0481,
+          "4": 16.9337,
+          "5": 11.1517,
+          "6": 17.2709
+        }
+      },
+      "by_split": {
+        "Training": {
+          "counts": {
+            "0": 3995,
+            "1": 436,
+            "2": 4097,
+            "3": 7215,
+            "4": 4830,
+            "5": 3171,
+            "6": 4965
+          },
+          "percentages": {
+            "0": 13.9155,
+            "1": 1.5187,
+            "2": 14.2708,
+            "3": 25.1315,
+            "4": 16.824,
+            "5": 11.0453,
+            "6": 17.2942
+          }
+        },
+        "PublicTest": {
+          "counts": {
+            "0": 467,
+            "1": 56,
+            "2": 496,
+            "3": 895,
+            "4": 653,
+            "5": 415,
+            "6": 607
+          },
+          "percentages": {
+            "0": 13.012,
+            "1": 1.5603,
+            "2": 13.82,
+            "3": 24.9373,
+            "4": 18.1945,
+            "5": 11.5631,
+            "6": 16.9128
+          }
+        },
+        "PrivateTest": {
+          "counts": {
+            "0": 491,
+            "1": 55,
+            "2": 528,
+            "3": 879,
+            "4": 594,
+            "5": 416,
+            "6": 626
+          },
+          "percentages": {
+            "0": 13.6807,
+            "1": 1.5325,
+            "2": 14.7116,
+            "3": 24.4915,
+            "4": 16.5506,
+            "5": 11.591,
+            "6": 17.4422
+          }
+        }
+      }
+    },
+    "class_imbalance": {
+      "majority_class": {
+        "id": 3,
+        "name": "Happy"
+      },
+      "minority_class": {
+        "id": 1,
+        "name": "Disgust"
+      },
+      "majority_to_minority_ratio": 16.4333,
+      "note": "Ratio of the largest to smallest non-empty class. Descriptive only; no automatic resampling or class balancing is applied."
+    }
+  },
+  "source": {
+    "file": "data\\raw\\fer2013.csv",
+    "sha256": "3b8d9617d1017f34733c8f2474d7784c563ce86c40a86ac12c2d37cc968f871b",
+    "generated_at_utc": "2026-11-16T14:30:15.439317+00:00"
+  },
+  "contract": {
+    "required_columns": [
+      "emotion",
+      "pixels",
+      "Usage"
+    ],
+    "label_mapping": {
+      "0": "Angry",
+      "1": "Disgust",
+      "2": "Fear",
+      "3": "Happy",
+      "4": "Sad",
+      "5": "Surprise",
+      "6": "Neutral"
+    },
+    "image_shape": [
+      48,
+      48
+    ],
+    "expected_pixel_count": 2304,
+    "original_splits": [
+      "Training",
+      "PublicTest",
+      "PrivateTest"
+    ],
+    "split_policy": "Preserve Usage exactly; do not reshuffle, merge or resample.",
+    "eda_sample_policy": "One reproducible sample per class from valid Training rows only."
+  },
+  "outputs": {
+    "manifest": "data\\processed\\fer2013_manifest.csv",
+    "summary": "data\\processed\\data_validation_summary.json",
+    "class_distribution_by_split": "figures\\EDA_class_distribution_by_split.png",
+    "class_distribution_overall": "figures\\EDA_class_distribution_overall.png",
+    "sample_images_by_class": "figures\\EDA_sample_images_by_class.png",
+    "sample_image_sources": "data\\processed\\EDA_sample_image_sources.csv"
+  }
+}
