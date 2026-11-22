@@ -1,0 +1,2 @@
+test_loss,test_accuracy,epochs,seed
+0.03707918783072382,0.9869,30,42
