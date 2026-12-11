@@ -1,0 +1,52 @@
+{
+  "model": "faster_rcnn",
+  "num_completed_folds": 3,
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "num_parameters": 41304286,
+  "metrics_mean_std": {
+    "val_map_50": {
+      "mean": 0.579362,
+      "std": 0.080145,
+      "formatted": "0.5794 ± 0.0801"
+    },
+    "val_map_50_95": {
+      "mean": 0.282051,
+      "std": 0.037409,
+      "formatted": "0.2821 ± 0.0374"
+    },
+    "precision": {
+      "mean": 0.436667,
+      "std": 0.051975,
+      "formatted": "0.4367 ± 0.0520"
+    },
+    "recall": {
+      "mean": 0.722761,
+      "std": 0.04304,
+      "formatted": "0.7228 ± 0.0430"
+    },
+    "best_val_loss": {
+      "mean": 0.192091,
+      "std": 0.00737,
+      "formatted": "0.1921 ± 0.0074"
+    },
+    "latency_ms_per_image": {
+      "mean": 88.314,
+      "std": 0.189042,
+      "formatted": "88.3140 ± 0.1890"
+    },
+    "fps": {
+      "mean": 11.323333,
+      "std": 0.025166,
+      "formatted": "11.3233 ± 0.0252"
+    },
+    "train_time_sec": {
+      "mean": 3488.656667,
+      "std": 228.830337,
+      "formatted": "3488.6567 ± 228.8303"
+    }
+  }
+}
