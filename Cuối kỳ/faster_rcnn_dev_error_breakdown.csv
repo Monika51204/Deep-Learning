@@ -1,0 +1,4 @@
+Fold,Tong_GT,TP_dung,TP_Drown_Swim,FN_Drowning,FN_Swimming,Nham_lop,Bao_nham_FP
+Fold 1 (385 ảnh),401,298 (74.31%),177 / 121,16,32,55,253
+Fold 2 (381 ảnh),411,309 (75.18%),135 / 174,22,27,53,357
+Fold 3 (382 ảnh),401,270 (67.33%),138 / 132,24,33,74,351
